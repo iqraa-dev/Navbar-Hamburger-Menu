@@ -1,0 +1,200 @@
+/* reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background-color: #f4f1eb;
+    color: #1a1a1a;
+}
+
+/* --- navbar-- */
+
+.navbar {
+    background-color: white;
+    border-bottom: 1px solid #e0ddd6;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.nav-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 24px;
+    height: 64px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* logo */
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    color: #1a1a1a;
+    text-decoration: none;
+}
+
+.logo span {
+    color: #c9b99a;
+}
+
+/* desktop nav links */
+.nav-links {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    font-size: 14px;
+    color: #888;
+    transition: color 0.2s;
+}
+
+.nav-links a:hover {
+    color: #1a1a1a;
+}
+
+/* contact button inside nav */
+.nav-btn {
+    background-color: #1a1a1a;
+    color: white !important;
+    padding: 8px 20px;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: background-color 0.2s !important;
+}
+
+.nav-btn:hover {
+    background-color: #333 !important;
+    color: white !important;
+}
+
+/*  HB BUTTON  */
+
+.hamburger {
+    display: none; /* hidden on desktop */
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 4px;
+    width: 36px;
+    height: 36px;
+}
+
+/* the three lines */
+.hamburger span {
+    display: block;
+    width: 24px;
+    height: 2px;
+    background-color: #1a1a1a;
+    border-radius: 2px;
+    transition: all 0.3s ease;
+}
+
+/* X animation */
+.hamburger.open span:nth-child(1) {
+    transform: translateY(7px) rotate(45deg);
+}
+
+.hamburger.open span:nth-child(2) {
+    opacity: 0;
+}
+
+.hamburger.open span:nth-child(3) {
+    transform: translateY(-7px) rotate(-45deg);
+}
+
+/*  MOBILE MENU  */
+
+.mobile-menu {
+    list-style: none;
+    display: none; /* hidden by default */
+    flex-direction: column;
+    padding: 16px 24px 24px;
+    border-top: 1px solid #e0ddd6;
+    gap: 4px;
+}
+
+.mobile-menu.open {
+    display: flex;
+}
+
+.mobile-menu a {
+    display: block;
+    padding: 12px 0;
+    text-decoration: none;
+    font-size: 16px;
+    color: #1a1a1a;
+    border-bottom: 1px solid #f0ede6;
+    transition: color 0.2s;
+}
+
+.mobile-menu a:hover {
+    color: #c9b99a;
+}
+
+/*  HERO SECTION  */
+
+.hero {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 100px 24px;
+    text-align: center;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 52px;
+    font-weight: 500;
+    line-height: 1.2;
+    color: #1a1a1a;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    color: #888;
+    margin-bottom: 36px;
+}
+
+.hero-btn {
+    display: inline-block;
+    padding: 14px 32px;
+    background-color: #1a1a1a;
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+    font-size: 15px;
+    transition: background-color 0.2s;
+}
+
+.hero-btn:hover {
+    background-color: #333;
+}
+
+/* ---RESPONSIVE ---- */
+
+@media (max-width: 640px) {
+    .nav-links {
+        display: none;
+    }
+
+    .hamburger {
+        display: flex;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+}
