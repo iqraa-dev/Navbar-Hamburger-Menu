@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>devGrow — Navbar</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500&family=Playfair+Display:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- navbar -->
+  <nav class="navbar">
+    <div class="nav-container">
+
+      <!-- logo -->
+      <a href="#" class="logo">dev<span>Grow</span></a>
+
+      <!-- desktop links -->
+      <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Projects</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Blog</a></li>
+        <li><a href="#" class="nav-btn">Contact</a></li>
+      </ul>
+      <!-- hamburger button -->
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+    </div>
+    <!-- mobile menu -->
+    <ul class="mobile-menu" id="mobileMenu">
+      <li><a href="#" onclick="closeMenu()">Home</a></li>
+      <li><a href="#" onclick="closeMenu()">Projects</a></li>
+      <li><a href="#" onclick="closeMenu()">About</a></li>
+      <li><a href="#" onclick="closeMenu()">Blog</a></li>
+      <li><a href="#" onclick="closeMenu()">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- hero section just to show navbar in context -->
+  <section class="hero">
+    <h1>Building one project <br> at a time. <span>🙌</span></h1>
+    <p>A beginner developer on a journey from zero to employed.</p>
+    <a href="#" class="hero-btn">See My Projects</a>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
